@@ -1,0 +1,39 @@
+nct_id,title,condition,intervention,phase,status,country,sponsor,start_year,completion_year
+CT-0001,Randomized trial of inhaled combination for asthma,Asthma,Budesonide+Formoterol,Phase 3,Active,India,ABC Pharma,2021,2024
+CT-0002,Tiotropium maintenance therapy in COPD,COPD,Tiotropium,Phase 3,Completed,India,NovaCare,2019,2022
+CT-0003,Formoterol rapid onset study,Asthma,Formoterol,Phase 2,Active,India,Genex Labs,2022,2025
+CT-0004,Budesonide nasal spray post market study,Allergic Rhinitis,Budesonide,Phase 4,Active,US,GlobalMed,2020,2023
+CT-0005,Salmeterol adherence study,Asthma,Salmeterol,Phase 2,Recruiting,India,Sunrise Pharma,2023,2026
+CT-0006,Gefitinib combination in NSCLC,Oncology,Gefitinib+Chemo,Phase 2,Active,India,ABC Pharma,2020,2024
+CT-0007,Osimertinib first-line extension,Oncology,Osimertinib,Phase 3,Recruiting,US,GlobalMed,2021,2025
+CT-0008,Letrozole adjuvant therapy in breast cancer,Oncology,Letrozole,Phase 3,Completed,India,ZYT Biocare,2018,2022
+CT-0009,Metformin pediatric dosing,Diabetes,Metformin,Phase 1,Active,India,Medico Ltd,2022,2024
+CT-0010,Sitagliptin combined formulation study,Diabetes,Sitagliptin+Metformin,Phase 3,Active,India,Genex Labs,2020,2023
+CT-0011,Amlodipine OD tablet bioequivalence,Cardio,Amlodipine,Phase 1,Completed,India,LifeWell Pharma,2019,2020
+CT-0012,Rosuvastatin hepatic safety study,Cardio,Rosuvastatin,Phase 4,Active,US,HealthCorp,2021,2024
+CT-0013,Meropenem pediatric PK,Anti-infective,Meropenem,Phase 2,Active,India,Sunrise Pharma,2021,2024
+CT-0014,Azithromycin long-term safety,Anti-infective,Azithromycin,Phase 4,Completed,China,EastBio,2016,2019
+CT-0015,Imatinib switching study,Oncology,Imatinib,Phase 2,Recruiting,India,NovaCare,2023,2026
+CT-0016,Novel insulin analog comparison,Diabetes,Insulin-analog,Phase 3,Active,India,SmallBiotech,2020,2024
+CT-0017,Tiotropium user experience study,COPD,Tiotropium,Phase 4,Completed,India,Genex Labs,2018,2020
+CT-0018,Formoterol pediatric safety,Asthma,Formoterol,Phase 1,Active,India,Sunrise Pharma,2022,2024
+CT-0019,Sitagliptin long-acting injection,Diabetes,Sitagliptin (injection),Phase 2,Recruiting,US,GlobalMed,2023,2026
+CT-0020,Budesonide+Formoterol device usability,Asthma,Budesonide+Formoterol,Phase 1,Completed,India,ABC Pharma,2018,2019
+CT-0021,Gefitinib resistance biomarker study,Oncology,Gefitinib,Phase 2,Active,India,ABC Pharma,2021,2024
+CT-0022,Osimertinib combination immunotherapy trial,Oncology,Osimertinib+IO,Phase 3,Recruiting,EU,EuroBio,2022,2026
+CT-0023,Salmeterol real-world effectiveness study,Asthma,Salmeterol,Phase 4,Active,India,NovaCare,2020,2023
+CT-0024,Metformin novel sustained release study,Diabetes,Metformin SR,Phase 2,Completed,India,SmallBiotech,2019,2021
+CT-0025,Amlodipine once-weekly formulation,Cardio,Amlodipine (long-acting),Phase 1,Recruiting,US,HealthCorp,2023,2025
+CT-0026,Rosuvastatin adherence digital program,Cardio,Rosuvastatin,Phase 2,Active,India,Genex Labs,2021,2024
+CT-0027,Azithromycin nasal spray formulation,Anti-infective,Azithromycin,Phase 1,Active,China,EastBio,2022,2025
+CT-0028,Meropenem new process clinical comparability,Anti-infective,Meropenem,Phase 3,Completed,India,ABC Pharma,2017,2020
+CT-0029,Letrozole real-world outcomes,Oncology,Letrozole,Phase 4,Active,India,ZYT Biocare,2019,2023
+CT-0030,Imatinib pediatric formulation,Oncology,Imatinib,Phase 1,Recruiting,US,GlobalMed,2023,2026
+CT-0031,Novel GLP-1 combo for diabetes,Diabetes,GLP1+Sitagliptin,Phase 2,Active,India,LifeWell Pharma,2021,2024
+CT-0032,Formoterol adherence reminder app study,Asthma,Formoterol,Phase 3,Recruiting,India,Sunrise Pharma,2023,2026
+CT-0033,Budesonide nasal microgel trial,Allergic Rhinitis,Budesonide,Phase 2,Active,EU,EuroBio,2021,2024
+CT-0034,Sitagliptin hepatic safety,Diabetes,Sitagliptin,Phase 4,Completed,India,Genex Labs,2018,2021
+CT-0035,Gefitinib dose optimization study,Oncology,Gefitinib,Phase 1,Active,India,SmallBiotech,2022,2024
+CT-0036,Osimertinib adjuvant therapy extension,Oncology,Osimertinib,Phase 3,Active,US,GlobalMed,2020,2024
+CT-0037,Salmeterol vs Formoterol head-to-head,Asthma,Salmeterol vs Formoterol,Phase 3,Completed,India,ABC Pharma,2017,2020
+CT-0038,Metformin fixed-dose combination in elderly,Diabetes,Metformin+Sitagliptin,Phase 2,Active,India,Medico Ltd,2021,2024

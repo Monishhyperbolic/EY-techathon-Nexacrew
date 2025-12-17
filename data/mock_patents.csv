@@ -1,0 +1,51 @@
+patent_id,title,country,assignee,filing_year,grant_year,expiry_year,claims_summary,status
+P-0001,Salmeterol dry powder inhaler formulation,India,ABC Pharma,2012,2014,2033,DPI formulation improving lung deposition,Granted
+P-0002,Salmeterol metered dose inhaler device,US,GlobalMed,2015,2017,2035,Novel propellant system for better dosing,Granted
+P-0003,Salmeterol synthesis route optimization,India,NovaCare,2018,2020,2038,Lower cost synthetic pathway,Pending
+P-0004,Formoterol combination with corticosteroid,India,Genex Labs,2013,2016,2034,Combination product with enhanced stability,Granted
+P-0005,Formoterol fast-acting salt form,EU,EuroBio,2014,2017,2033,New salt improving onset of action,Granted
+P-0006,Budesonide micronized composition,India,Sunrise Pharma,2011,2013,2031,Micronization for improved lung dispersion,Granted
+P-0007,Budesonide extended-release oral capsule,US,GlobalMed,2016,2018,2038,ER capsule design for GI targeting,Granted
+P-0008,Tiotropium crystalline polymorph,India,NovaCare,2010,2012,2032,Stable polymorph with enhanced purity,Granted
+P-0009,Tiotropium DPI blister packaging,China,EastBio,2015,2017,2036,Improved moisture barrier packaging,Granted
+P-0010,Metformin sustained release matrix,India,Medico Ltd,2008,2010,2030,Hydrophilic polymer matrix,Granted
+P-0011,Metformin liquid oral suspension,US,HealthCorp,2014,2016,2034,Pediatric formulation,Granted
+P-0012,Metformin novel synthesis process,India,SmallBiotech,2021,,2029,Eco-friendly synthesis route,Pending
+P-0013,Amlodipine orally disintegrating tablet,India,LifeWell Pharma,2018,2020,2040,ODT for improved adherence,Granted
+P-0014,Amlodipine prodrug derivative,US,GlobalMed,2019,2021,2041,Prodrug improving bioavailability,Granted
+P-0015,Amlodipine solid dispersion formulation,EU,EuroBio,2013,2015,2033,Solid dispersion enhancing dissolution,Granted
+P-0016,Rosuvastatin combination with ezetimibe,India,Medico Ltd,2014,2017,2036,Dual lipid lowering combination,Granted
+P-0017,Rosuvastatin salt form stabilization,US,HealthCorp,2015,2018,2037,Stabilized salt with reduced degradation,Granted
+P-0018,Rosuvastatin controlled release tablet,India,Genex Labs,2020,,2042,CR mechanism using polymer coatings,Pending
+P-0019,Gefitinib crystalline form A,India,ABC Pharma,2011,2013,2033,Improved crystallinity for solubility,Granted
+P-0020,Gefitinib synthesis process improvement,India,NovaCare,2013,2015,2035,Cost-efficient manufacturing,Granted
+P-0021,Gefitinib nanoparticle formulation,US,GlobalMed,2017,2019,2039,Nano-dispersion for targeted therapy,Granted
+P-0022,Osimertinib novel salt composition,US,GlobalMed,2017,2019,2039,Salt improving bioavailability,Granted
+P-0023,Osimertinib stabilized formulation,India,Sunrise Pharma,2018,2020,2038,Stability enhancement via polymer carriers,Pending
+P-0024,Osimertinib controlled release tablet,EU,EuroBio,2019,2021,2041,CR matrix for once-daily delivery,Granted
+P-0025,Letrozole crystalline form B,India,ZYT Biocare,2010,2012,2032,New crystal form with higher melting point,Granted
+P-0026,Letrozole topical gel,US,HealthCorp,2016,2018,2038,Dermal absorption enhancement,Granted
+P-0027,Letrozole combination with vitamin D,India,SmallBiotech,2021,,2031,Adjunct therapy for bone health,Pending
+P-0028,Imatinib mesylate stable formulation,India,NovaCare,2008,2010,2030,Moisture resistant formulation,Granted
+P-0029,Imatinib oral suspension for pediatrics,US,HealthCorp,2015,2017,2037,Stable liquid format,Granted
+P-0030,Imatinib once-weekly depot injection,EU,EuroBio,2016,2018,2038,Depot system for slow release,Granted
+P-0031,Azithromycin taste-masked oral suspension,India,Medico Ltd,2013,2015,2033,Taste masking using polymers,Granted
+P-0032,Azithromycin extended release tablet,US,GlobalMed,2014,2016,2034,Extended-release bilayer tablet,Granted
+P-0033,Azithromycin stable dry syrup,China,EastBio,2018,2020,2038,Stabilized powder for reconstitution,Granted
+P-0034,Meropenem dry powder formulation,India,Sunrise Pharma,2012,2014,2032,Enhanced stability via lyophilization,Granted
+P-0035,Meropenem improved synthesis pathway,India,ABC Pharma,2019,2021,2039,Reduced impurities,Pending
+P-0036,Meropenem infusion-ready solution,US,HealthCorp,2017,2019,2037,Ready-to-use sterile solution,Granted
+P-0037,Sitagliptin solid dispersion formulation,India,LifeWell Pharma,2015,2017,2035,Enhanced dissolution profile,Granted
+P-0038,Sitagliptin combination with metformin,India,Genex Labs,2014,2016,2034,Fixed-dose combination claims,Granted
+P-0039,Sitagliptin once-weekly injection,US,GlobalMed,2019,2021,2041,Long-acting injectable technology,Granted
+P-0040,Budesonide + Formoterol dual inhaler,India,Sunrise Pharma,2017,2019,2037,Dual-channel inhaler device,Granted
+P-0041,Budesonide nasal spray micro-gel,EU,EuroBio,2016,2018,2036,Gel system for prolonged nasal retention,Granted
+P-0042,Tiotropium + Olodaterol co-formulation,US,GlobalMed,2013,2015,2034,Combination for COPD maintenance therapy,Granted
+P-0043,Formoterol sustained-release capsule,India,ABC Pharma,2020,,2040,SR capsule mechanism using micro-beads,Pending
+P-0044,Salbutamol new synthesis route,India,SmallBiotech,2022,,2028,Improved synthetic yield,Pending
+P-0045,Salbutamol inhaler valve redesign,China,EastBio,2015,2017,2036,Valve for consistent spray performance,Granted
+P-0046,Salbutamol pediatric nebulizer solution,US,HealthCorp,2016,2018,2038,Nebulizer solution with lower irritancy,Granted
+P-0047,Imatinib amorphous form stabilization,India,NovaCare,2017,2019,2039,Amorphous form with enhanced solubility,Granted
+P-0048,Osimertinib prodrug compound,India,LifeWell Pharma,2020,,2042,Prodrug enabling oral bioavailability,Pending
+P-0049,Rosuvastatin effervescent tablet,US,GlobalMed,2018,2020,2040,Effervescent system for quicker absorption,Granted
+P-0050,Amlodipine extended-release bead system,India,Sunrise Pharma,2016,2018,2038,Multi-bead ER mechanism,Granted

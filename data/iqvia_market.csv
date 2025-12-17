@@ -1,0 +1,109 @@
+id,year,country,therapy_area,indication,molecule,brand_name,company,route,formulation,trx,nrx,units_sold,patients_treated,net_sales_inr,market_share_pct
+1,2022,India,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,16727,6630,18388,10618,6738040.94,12.02
+2,2022,India,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,9000,3332,10386,5871,2040838.58,48.65
+3,2022,India,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,16873,4831,15045,13989,10048123.18,28.61
+4,2022,India,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,11438,4259,9948,9183,6631615.64,21.49
+5,2022,India,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,21208,6148,22419,14209,20574706.63,7.09
+6,2022,India,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,20072,5279,25580,16935,29211216.02,41.38
+7,2022,India,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,3297,1275,3363,2870,1182468.08,27.28
+8,2022,India,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,12861,3880,14549,8273,7783790.99,28.4
+9,2022,India,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,23610,10480,28038,19800,33558041.01,45.27
+10,2022,India,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,10901,2918,9789,6984,2821129.48,19.64
+11,2022,India,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,5352,2225,5236,4332,3025029.94,29.42
+12,2022,India,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,3203,848,4142,2134,3856149.99,13.94
+13,2023,India,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,8045,3148,9368,5336,9675330.92,8.33
+14,2023,India,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,12615,5331,14023,10895,7949562.16,7.86
+15,2023,India,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,10249,4057,11466,8118,13870756.42,26.25
+16,2023,India,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,8311,3342,8981,5706,9991960.7,27.22
+17,2023,India,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,21255,5421,18150,16179,5119435.54,33.64
+18,2023,India,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,16577,7153,15327,12241,12159193.03,39.0
+19,2023,India,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,3023,930,2662,2656,4258218.8,41.37
+20,2023,India,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,35074,14406,31331,22839,47712098.61,29.27
+21,2023,India,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,41719,13083,35670,26950,20705795.16,24.22
+22,2023,India,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,13874,3487,14642,9066,10303308.33,14.99
+23,2023,India,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,3622,1588,3482,2855,3167177.52,36.64
+24,2023,India,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,5222,2310,4835,3293,4420021.21,18.54
+25,2024,India,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,11407,4242,11992,10199,3044783.55,17.54
+26,2024,India,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,24988,6971,26105,20486,37015863.61,15.89
+27,2024,India,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,19653,5847,22878,13272,13327054.48,33.45
+28,2024,India,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,17456,4679,21255,12762,10770597.86,13.39
+29,2024,India,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,10336,3984,8354,7407,8948092.01,15.19
+30,2024,India,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,23000,8928,22847,19374,32608226.66,11.19
+31,2024,India,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,3861,1679,4782,3338,2066886.41,34.7
+32,2024,India,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,39228,13962,36126,28476,12593505.99,45.37
+33,2024,India,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,43254,13746,42155,30535,49471433.01,45.37
+34,2024,India,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,15000,5676,12631,10068,6151759.92,45.43
+35,2024,India,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,6850,1851,7752,6202,1415073.4,12.24
+36,2024,India,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,6313,2401,5758,4366,7107383.65,15.68
+37,2022,Brazil,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,8733,3317,10694,5928,9212413.4,30.57
+38,2022,Brazil,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,4933,1494,4548,3843,7226419.39,22.69
+39,2022,Brazil,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,12488,5107,13128,8822,11863288.42,27.16
+40,2022,Brazil,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,5559,1701,4514,3805,5776434.64,12.97
+41,2022,Brazil,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,21692,9392,21368,13756,4774270.4,46.77
+42,2022,Brazil,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,13021,5764,15970,8224,7588424.73,22.33
+43,2022,Brazil,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,4024,1142,4339,3198,5702012.85,36.32
+44,2022,Brazil,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,14007,5224,18139,12195,5352203.84,28.32
+45,2022,Brazil,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,24031,9357,27665,16344,16036811.41,18.21
+46,2022,Brazil,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,7739,3276,9724,5142,6692262.47,27.57
+47,2022,Brazil,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,5803,2265,6951,4073,7874711.3,20.21
+48,2022,Brazil,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,2195,802,1795,1914,1767583.94,29.42
+49,2023,Brazil,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,8172,2092,6690,5857,10373379.32,21.21
+50,2023,Brazil,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,5920,2391,5374,4350,5977765.1,8.84
+51,2023,Brazil,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,3974,1423,4445,2910,4545933.05,48.91
+52,2023,Brazil,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,8102,3314,7578,6423,6243910.39,8.53
+53,2023,Brazil,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,6431,2682,7382,4067,4705169.3,12.8
+54,2023,Brazil,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,6803,2448,7873,5553,7199319.58,17.6
+55,2023,Brazil,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,5364,1935,5931,3652,3998755.16,16.15
+56,2023,Brazil,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,14449,3653,12397,9770,3753899.83,6.83
+57,2023,Brazil,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,24464,8436,20767,16851,20527758.0,26.31
+58,2023,Brazil,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,3151,1038,3491,2393,3231734.12,7.04
+59,2023,Brazil,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,3781,1325,4643,2676,3993876.81,12.33
+60,2023,Brazil,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,1627,415,1778,1145,2314080.98,30.9
+61,2024,Brazil,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,10153,3468,10892,7142,14456899.86,22.37
+62,2024,Brazil,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,19897,5753,16607,12815,6586133.86,5.82
+63,2024,Brazil,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,4882,1290,4684,3387,6338485.65,6.05
+64,2024,Brazil,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,11280,3086,12953,9090,11478817.91,44.49
+65,2024,Brazil,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,19060,5840,16938,12692,22410732.32,41.31
+66,2024,Brazil,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,20544,6664,24410,15727,13210708.31,46.88
+67,2024,Brazil,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,4652,1861,5476,3539,1554051.91,45.61
+68,2024,Brazil,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,18842,5916,23510,12452,13301739.44,5.49
+69,2024,Brazil,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,21072,6613,26867,18394,30254951.94,30.8
+70,2024,Brazil,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,6325,1952,6099,4777,6794783.01,38.86
+71,2024,Brazil,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,6657,1785,6971,4454,1829519.27,29.73
+72,2024,Brazil,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,3552,1137,3049,2301,1370678.39,39.27
+73,2022,South Africa,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,6568,1752,7556,5709,1934879.65,41.98
+74,2022,South Africa,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,7114,1899,9200,6237,4884131.17,21.68
+75,2022,South Africa,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,8656,3870,10185,5501,5965173.86,8.76
+76,2022,South Africa,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,7351,2461,9212,5330,2532836.5,27.17
+77,2022,South Africa,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,3310,864,2844,2481,1167715.44,34.21
+78,2022,South Africa,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,10814,4784,10678,7771,6179397.65,44.09
+79,2022,South Africa,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,1584,399,2035,1002,405674.89,45.1
+80,2022,South Africa,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,12371,3275,13322,7749,18062814.17,28.54
+81,2022,South Africa,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,12544,4276,13971,8664,12037330.35,45.55
+82,2022,South Africa,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,1409,620,1754,1136,1116426.47,32.91
+83,2022,South Africa,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,1749,599,1708,1465,1676858.9,8.5
+84,2022,South Africa,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,3748,1460,4003,2353,2257742.36,41.62
+85,2023,South Africa,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,7575,3273,9175,6413,10868154.65,37.66
+86,2023,South Africa,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,7807,3408,9626,5964,2020328.8,6.19
+87,2023,South Africa,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,5384,2409,4712,3577,5235239.7,22.14
+88,2023,South Africa,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,9990,4172,10333,6568,7385260.88,17.3
+89,2023,South Africa,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,4514,1862,5867,2946,6751264.29,29.99
+90,2023,South Africa,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,13102,5501,12101,8333,10294338.04,10.81
+91,2023,South Africa,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,3413,1009,3876,2433,3425173.19,21.12
+92,2023,South Africa,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,6063,2146,7191,4223,5312476.7,43.35
+93,2023,South Africa,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,11547,4911,11567,8365,4321116.0,6.3
+94,2023,South Africa,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,4834,1889,4381,3428,1823785.63,5.65
+95,2023,South Africa,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,2403,789,2448,1723,3305101.35,20.67
+96,2023,South Africa,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,2388,786,2653,1601,3154721.9,47.73
+97,2024,South Africa,Respiratory,Asthma,Salmeterol,Airza,ABC Pharma,Inhalation,DPI,4955,1726,4603,3170,3948522.97,49.1
+98,2024,South Africa,Respiratory,Asthma,Formoterol,BreatheEZ,XYZ Labs,Inhalation,MDI,6892,2596,6341,5451,2058105.07,10.8
+99,2024,South Africa,Respiratory,COPD,Tiotropium,RespiFree,NovaCare,Inhalation,DPI,2864,795,3208,2436,1249975.93,20.56
+100,2024,South Africa,Respiratory,COPD,Formoterol,BroncoRelief,CiplaMock,Inhalation,MDI,8683,3330,7694,6495,3907139.22,6.84
+101,2024,South Africa,Diabetes,Type 2 Diabetes,Metformin,GlucoNorm,ABC Pharma,Oral,Tablet,4928,1406,4160,3977,1758441.64,25.74
+102,2024,South Africa,Diabetes,Type 2 Diabetes,Dapagliflozin,SugraDown,SunMock,Oral,Tablet,5479,1921,6274,4274,1375808.58,40.97
+103,2024,South Africa,Diabetes,Type 1 Diabetes,Insulin Glargine,Basalog,NovaCare,Injection,Vial,2171,922,2736,1903,606580.33,17.46
+104,2024,South Africa,Cardiology,Hypertension,Amlodipine,CardiSafe,XYZ Labs,Oral,Tablet,16629,4770,15043,11281,11334554.78,26.8
+105,2024,South Africa,Cardiology,Hypertension,Losartan,PressDown,SunMock,Oral,Tablet,12099,4143,14201,9420,2996779.09,16.36
+106,2024,South Africa,Cardiology,Heart Failure,Sacubitril/Valsartan,CardioMax,NovaCare,Oral,Tablet,5345,1883,5698,3454,1813684.72,25.13
+107,2024,South Africa,Oncology,Breast Cancer,Trastuzumab,HerceptoMock,ABC Pharma,IV,Vial,2791,848,2759,2286,631024.33,19.49
+108,2024,South Africa,Oncology,Lung Cancer,Osimertinib,Lungo,XYZ Labs,Oral,Tablet,1362,373,1696,1078,1323414.8,35.56
